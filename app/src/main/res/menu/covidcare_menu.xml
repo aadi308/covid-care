@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="@string/covid_care">
+        <menu>
+
+            <item
+                android:id="@+id/statstics"
+                android:icon="@drawable/ic_baseline_notes_24"
+                android:title="@string/statstics"/>
+            <item
+                android:id="@+id/test"
+                android:title="@string/self_test"
+                android:icon="@drawable/ic_baseline_priority_high_24"/>
+            <item
+                android:id="@+id/help"
+                android:title="@string/request_for_help"
+                android:icon="@drawable/ic_baseline_help_24"/>
+
+
+            <item
+                android:id="@+id/info"
+                android:icon="@drawable/ic_baseline_info_24"
+                android:title="@string/information"/>
+            <item
+                android:id="@+id/red"
+                android:title="@string/red_zone"
+                android:icon="@drawable/ic_warning"/>
+
+        </menu>
+    </item>
+</menu>

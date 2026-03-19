@@ -1,0 +1,73 @@
+<resources>
+
+    <string name="app_name">om</string>
+    <string name="open">open</string>
+    <string name="close">close</string>
+    <string name="statstics">STATSTICS</string>
+    <string name="_1_456_366">1,456,366</string>
+    <string name="pcr_test">PCR TEST</string>
+    <string name="_173_567">173,567</string>
+    <string name="infected">INFECTED</string>
+
+    <string name="recoverded">RECOVERDED</string>
+    <string name="death">DEATH</string>
+    <string name="_960">960</string>
+    <string name="_134_842">134,842</string>
+    <string name="login">Login</string>
+    <string name="self_test">Self Test</string>
+    <string name="request_for_help">Request for help</string>
+    <string name="information">Information</string>
+    <string name="todo">TODO</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="_137_992">137,992</string>
+    <string name="covid_care">COVID CARE</string>
+    <string name="_1_469_812">1,469,812</string>
+    <string name="_1_76_500">1,76,500</string>
+    <string name="_984">984</string>
+
+    <string name="lo">LOGIN</string>
+
+    <string name="full_name">FULL NAME</string>
+    <string name="user_name">username</string>
+    <string name="singupemail">EMAIL</string>
+    <string name="confirm_password">CONFIRM PASSWORD</string>
+    <string name="password">PASSWORD</string>
+    <string name="email">EMAIL</string>
+    <string name="gender">GENDER</string>
+    <string name="male">male</string>
+    <string name="female">female</string>
+    <string name="register">REGISTER</string>
+    <string name="red_zone">Red Zone</string>
+    <string name="_46_921_952">46,921,952</string>
+    <string name="_1_206_617">1,206,617</string>
+    <string name="worldwide_case">WorldWide Case</string>
+    <string name="worldwide_death">WorldWide Death</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="address">Address</string>
+    <string name="age">Age</string>
+    <string name="others">Others</string>
+    <string name="tempreature">Tempreature:</string>
+    <string name="normal">Normal</string>
+    <string name="fever">Fever</string>
+    <string name="high_fever">High_Fever</string>
+    <string name="self_quarantine">Self Quarantine:</string>
+    <string name="yes">yes</string>
+    <string name="no">no</string>
+    <string name="dry_cough">Dry Cough:</string>
+    <string name="fatigue">Fatigue:</string>
+    <string name="sore_throat">Sore Throat:</string>
+    <string name="shortness_of_breathe">Shortness of Breathe:</string>
+    <string name="body_pain">Body Pain:</string>
+    <string name="diahorreha">Diahorreha:</string>
+    <string name="runny_nose">Runny Nose:</string>
+    <string name="nause">Nause:</string>
+    <string name="return_from_any_c_ovid_zone">Return from red zone?:</string>
+    <string name="do_you_have_other_health_problem">Do you have other health problem?</string>
+    <string name="submit">Submit</string>
+    <string name="suspected_people_name">Suspected people name</string>
+    <string name="contact_no_of_suspect">Contact no. of suspect</string>
+    <string name="return_country_or_place">Return country or place</string>
+
+</resources>
